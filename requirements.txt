@@ -1,0 +1,6 @@
+pandas          # Data manipulation
+geopandas       # Handling GeoJSON map data
+plotly          # Interactive visualizations
+folium          # Geographic mapping
+shapely         # Geometric calculations
+requests        # Downloading datasets via API
